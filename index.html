@@ -1747,12 +1747,7 @@ if('IntersectionObserver' in window){
    document.querySelectorAll('.oa-reveal').forEach(el=>io.observe(el));
  }else document.querySelectorAll('.oa-reveal').forEach(el=>el.classList.add('oa-visible'));
  const hero=document.querySelector('.hero');if(hero){const glow=document.createElement('span');glow.className='oa-glow';glow.style.top='110px';glow.style.right='8%';hero.prepend(glow)}
- const menu=document.getElementById('menu-btn'),sheet=document.getElementById('sheet');
- if(menu&&sheet){const close=()=>{menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open menu');sheet.hidden=true;sheet.classList.remove('is-open','is-closing');document.body.classList.remove('menu-open')};
- menu.addEventListener('click',()=>{if(menu.getAttribute('aria-expanded')==='true'){close()}else{sheet.hidden=false;menu.setAttribute('aria-expanded','true');menu.setAttribute('aria-label','Close menu');document.body.classList.add('menu-open');sheet.classList.remove('is-closing');sheet.classList.add('is-open')}});
- sheet.addEventListener('click',e=>{if(e.target.closest('a'))close()});
- document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
- }
+
 })();
 </script>
 </body>
